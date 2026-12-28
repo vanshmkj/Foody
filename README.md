@@ -1,16 +1,65 @@
-# React + Vite
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/45c480c5-03b0-461f-a4f7-fa90a0bf7b48" />
+# Foody – Food Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Foody is a food-related web application developed to practice frontend web development and create an engaging user interface.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Responsive website layout.
+- Food-focused user interface.
+- Organized sections for presenting food-related content.
+- User-friendly navigation.
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- JavaScript
+- HTML5
+- CSS3
+- [Add any framework or library actually used]
 
-## Expanding the ESLint configuration
+## Live Demo
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+
+# Foody – Food Website
+
+Foody is a food-related web application developed to practice frontend web development and create an engaging user interface.
+
+## Features
+
+- Responsive website layout.
+- Food-focused user interface.
+- Organized sections for presenting food-related content.
+- User-friendly navigation.
+
+## Tech Stack
+
+- JavaScript
+- HTML5
+- CSS3
+- [Add any framework or library actually used]
+
+## Live Demo
+
+https://foody-neon-tau.vercel.app
+
+## Screenshots
+
+
+## Getting Started
+
+1. Clone the repository.
+2. Open the project folder.
+3. Install dependencies if required.
+4. Run the application using the appropriate development command.
+
+
+## Screenshots
+
+Add screenshots of the website here.
+
+## Getting Started
+
+1. Clone the repository.
+2. Open the project folder.
+3. Install dependencies if required.
+4. Run the application using the appropriate development command.
