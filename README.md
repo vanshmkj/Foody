@@ -1,4 +1,3 @@
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/45c480c5-03b0-461f-a4f7-fa90a0bf7b48" />
 # Foody – Food Website
 
 Foody is a food-related web application developed to practice frontend web development and create an engaging user interface.
